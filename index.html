@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+    <div class="envelope" onclick="openLetter()">
+        💌
+        <p>Click to Open</p>
+    </div>
+
+    <div class="letter" id="letter">
+        <img src="photo.jpeg" class="photo">
+
+        <h2>My Love ❤️</h2>
+
+        <p id="typedText"></p>
+
+        <div class="countdown" id="countdown"></div>
+
+        <h3 class="question">Will you forgive me? 🥺❤️</h3>
+
+        <div class="buttons">
+            <button class="yes-btn" onclick="forgive()">Yes ❤️</button>
+            <button class="no-btn" onclick="noClick()">No 😒</button>
+        </div>
+
+        <p id="response"></p>
+    </div>
+</div>
+
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

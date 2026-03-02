@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: 'Segoe UI';
+    overflow-x: hidden;
+    padding: 40px 0;
+}
+
+.container {
+    text-align: center;
+    z-index: 2;
+}
+
+.envelope {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.envelope:hover {
+    transform: scale(1.1);
+}
+
+.letter {
+    display: none;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 420px;
+    max-width: 90%;
+    margin-top: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease forwards;
+}
+
+.photo {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.forgive-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4e88;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.forgive-btn:hover {
+    background: #ff1e66;
+}
+
+.countdown {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #ff4e88;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Falling Hearts */
+.hearts span {
+    position: absolute;
+    display: block;
+    color: white;
+    font-size: 20px;
+    animation: fall 8s linear infinite;
+}
+
+@keyframes fall {
+    0% {transform: translateY(-10%);}
+    100% {transform: translateY(110vh);}
+}
+
+.question {
+    margin-top: 20px;
+    color: #ff4e88;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.yes-btn, .no-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.yes-btn {
+    background: #ff4e88;
+    color: white;
+}
+
+.yes-btn:hover {
+    background: #ff1e66;
+}
+
+.no-btn {
+    background: #ccc;
+}
